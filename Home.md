@@ -1,5 +1,8 @@
 Welcome to the ROOT.Zfs wiki!
 
-Features
+[Features](https://github.com/bjornbouetsmith/ROOT.Zfs/wiki/Features)
 
-Goal
+[Goal of project](https://github.com/bjornbouetsmith/ROOT.Zfs/wiki/Goal)
+
+[Code Examples](https://github.com/bjornbouetsmith/ROOT.Zfs/wiki/Examples)
+
