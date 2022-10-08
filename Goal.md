@@ -1,0 +1,3 @@
+Goal of this project is to be more or less feature complete, so the most common used commands from either zfs or zpool is available.
+
+If anything is not available and exposed in the library and you really want it, please make an [issue](https://github.com/bjornbouetsmith/ROOT.Zfs/issues) so it can be tracked. And even better make a pull request with the required code, stating why its important to include.
