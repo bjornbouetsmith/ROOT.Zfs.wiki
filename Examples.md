@@ -27,7 +27,8 @@ var args = new PoolCreationArgs
         new()
         {
             Type = VDevCreationType.Mirror,
-            Devices = disksToUse.Select(d=>d.Id).ToArray() // prefer id, since its stable (comes from /dev/disk/by-id/
+            // prefer id, since its stable (comes from /dev/disk/by-id/
+            Devices = disksToUse.Select(d=>d.Id).ToArray() 
         },
         new()
         {
