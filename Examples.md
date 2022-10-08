@@ -14,7 +14,7 @@ Console.WriteLine(propertyValue.Value);
 
 Create a mirror pool, with a spare disk
 ~~~csharp
-ar disks = zfs.ListDisks();
+var disks = zfs.ListDisks();
 
 var disksToUse = disks.Where(d => d.DeviceName == "/dev/sda" || d.DeviceName == "/dev/sdb");
 var spare = disks.First(d => d.DeviceName == "/dev/sdc");
