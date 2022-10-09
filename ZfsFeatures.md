@@ -5,17 +5,12 @@
 | create |  volume - missing some options | Partial |
 | destroy | filesystem |volume - missing a few options | Partial | 
 | destroy |  snapshot | Partial |
-| rollback | snapshot | Missing |
 | clone | snapshot | Full |
 | promote| - |Full | 
-| rename | - | Missing | 
-| bookmark | - | Missing | 
-| program | - | Missing | 
 | list | some options missing | Partial | 
 | set | Only filesystem | Partial | 
 | get | Only filesystem | Partial | 
 | inherit | Only filesystem | Partial | 
-| upgrade | - | Missing | 
 
 The following is not supported yet
 ~~~
