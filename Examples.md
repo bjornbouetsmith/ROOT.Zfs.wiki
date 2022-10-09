@@ -1,4 +1,5 @@
 
+## Filesystem property examples
 **Set a filesystem property**
 ~~~csharp
 var zfs = new Core.Zfs();
@@ -12,6 +13,7 @@ var propertyValue = zfs.Properties.GetProperty("tank/myds","atime");
 Console.WriteLine(propertyValue.Value);
 ~~~
 
+## Zpool examples 
 Create a mirror pool, with a spare disk
 ~~~csharp
 var disks = zfs.ListDisks();
