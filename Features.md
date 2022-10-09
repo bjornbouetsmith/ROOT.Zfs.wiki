@@ -1,6 +1,6 @@
 Most implemented zfs commands are  missing a couple of options that I deemed unimportant so far - unless its marked as `full`
 
-**Implemented from zfs binary**
+**Implemented from [zfs binary](https://github.com/bjornbouetsmith/ROOT.Zfs/wiki/ZfsFeatures)**
 
 | command  |  Details | Implementation |
 | -------- | --------------- |--------|
@@ -79,7 +79,7 @@ The following is not supported yet
         wait [-t <activity>] <filesystem>
 ~~~
 
-**Implemented from zpool binary**
+**Implemented from **Implemented from [zpool binary](https://github.com/bjornbouetsmith/ROOT.Zfs/wiki/ZPoolFeatures)****
 
 ~~~
         version
