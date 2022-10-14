@@ -6,6 +6,10 @@
 | list | list -PH | Partial | 
 | status | status -vP | Partial | 
 | history | history -l | Partial |
+| iostat | iostat -LlPvHl| Partial | 
+| online | online [-e] | Full | 
+| offline | offline [-f] [-t] | Full | 
+| clear | clear | Full|
 
 Below commands are not supported yet
 ~~~
@@ -13,11 +17,7 @@ add [-fgLnP] [-o property=value] <pool> <vdev> ...
 remove [-npsw] <pool> <device> ...
 labelclear [-f] <vdev>
 checkpoint [-d [-w]] <pool> ...
-iostat [[[-c [script1,script2,...][-lq]]|[-rw]] [-T d | u] [-ghHLpPvy]
-	[[pool ...]|[pool vdev ...]|[vdev ...]] [[-n] interval [count]]
-online [-e] <pool> <device> ...
-offline [-f] [-t] <pool> <device> ...
-clear [-nF] <pool> [device]
+
 reopen [-n] <pool>
 attach [-fsw] [-o property=value] <pool> <device> <new-device>
 detach <pool> <device>
