@@ -10,6 +10,8 @@
 | online | online [-e] | Full | 
 | offline | offline [-f] [-t] | Full | 
 | clear | clear | Full|
+| get | get| Full|
+| set| set| Full|
 
 Not supported - but planned
 ~~~
@@ -22,8 +24,6 @@ resilver <pool> ...
 scrub [-s | -p] [-w] <pool> ...
 trim [-dw] [-r <rate>] [-c | -s] <pool> [<device> ...] 
 upgrade
-get [-Hp] [-o "all" | field[,...]] <"all" | property[,...]> <pool> ...
-set <property=value> <pool>
 ~~~ 
 
 Future versions
