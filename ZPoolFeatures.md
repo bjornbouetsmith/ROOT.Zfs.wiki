@@ -12,6 +12,7 @@
 | clear | clear | Full|
 | get | get| Full|
 | set| set| Full|
+| resilver | resilver | full | 
 
 Not supported - but planned
 ~~~
@@ -20,7 +21,6 @@ remove [-npsw] <pool> <device> ...
 replace [-fsw] [-o property=value] <pool> <device> [new-device]
 attach [-fsw] [-o property=value] <pool> <device> <new-device>
 detach <pool> <device>
-resilver <pool> ...
 scrub [-s | -p] [-w] <pool> ...
 trim [-dw] [-r <rate>] [-c | -s] <pool> [<device> ...] 
 upgrade
