@@ -8,9 +8,9 @@
 | clone | snapshot | Full |
 | promote| - |Full | 
 | list | - | Full | 
-| set | Only filesystem | Partial | 
-| get | Only filesystem | Partial | 
-| inherit | Only filesystem | Partial | 
+| set | - | Full | 
+| get | - | Full | 
+| inherit |  | Full | 
 
 **The following is not supported yet but planned**
 ~~~
