@@ -7,7 +7,7 @@
 | destroy |  snapshot | Partial |
 | clone | snapshot | Full |
 | promote| - |Full | 
-| list | some options missing | Partial | 
+| list | - | Full | 
 | set | Only filesystem | Partial | 
 | get | Only filesystem | Partial | 
 | inherit | Only filesystem | Partial | 
