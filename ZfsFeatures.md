@@ -1,8 +1,7 @@
 | command  |  Details | Implementation |
 | -------- | --------------- |--------|
 | version | - | Full | 
-| create | filesystem - missing some options | Partial | 
-| create |  volume - missing some options | Partial |
+| create |  dry-run not implemented | Full | 
 | destroy | filesystem |volume - missing a few options | Partial | 
 | destroy |  snapshot | Partial |
 | clone | snapshot | Full |
