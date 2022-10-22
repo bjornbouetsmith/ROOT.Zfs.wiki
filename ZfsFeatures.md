@@ -10,10 +10,10 @@
 | set | - | Full | 
 | get | - | Full | 
 | inherit |  | Full | 
+| mount | | Full | 
 
 **The following is not supported yet but planned**
 ~~~
-mount
 unmount
 allow
 unallow
