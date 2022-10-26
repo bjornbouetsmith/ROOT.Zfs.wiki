@@ -15,8 +15,6 @@
 
 **The following is not supported yet but planned**
 ~~~
-allow
-unallow
 hold
 holds
 release
@@ -24,6 +22,8 @@ release
 
 **Potential future development**
 ~~~
+allow
+unallow
 load-key
 unload-key
 change-key
