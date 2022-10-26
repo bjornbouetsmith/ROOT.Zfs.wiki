@@ -12,13 +12,9 @@
 | inherit |  | Full | 
 | mount | | Full | 
 | unmount | | Full | 
-
-**The following is not supported yet but planned**
-~~~
-hold
-holds
-release
-~~~
+| hold | | Full | 
+| holds | | Full | 
+| release | | Full | 
 
 **Potential future development**
 ~~~
