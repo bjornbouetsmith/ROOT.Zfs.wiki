@@ -13,17 +13,17 @@
 | get | get| Full|
 | set| set| Full|
 | resilver | resilver | full | 
+| attach | attach | full | 
+| replace | replace | full | 
+| detach | detach | full | 
+| scrub | scrub | full | 
+| trim | trim | full | 
+| upgrade | upgrade | full | 
 
 Not supported - but planned
 ~~~
 add [-fgLnP] [-o property=value] <pool> <vdev> ...
 remove [-npsw] <pool> <device> ...
-replace [-fsw] [-o property=value] <pool> <device> [new-device]
-attach [-fsw] [-o property=value] <pool> <device> <new-device>
-detach <pool> <device>
-scrub [-s | -p] [-w] <pool> ...
-trim [-dw] [-r <rate>] [-c | -s] <pool> [<device> ...] 
-upgrade
 ~~~ 
 
 Future versions
