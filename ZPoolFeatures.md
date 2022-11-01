@@ -19,10 +19,10 @@
 | scrub | scrub | full | 
 | trim | trim | full | 
 | upgrade | upgrade | full | 
+| add | add | full | 
 
 Not supported - but planned
 ~~~
-add [-fgLnP] [-o property=value] <pool> <vdev> ...
 remove [-npsw] <pool> <device> ...
 ~~~ 
 
