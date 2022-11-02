@@ -20,11 +20,8 @@
 | trim | trim | full | 
 | upgrade | upgrade | full | 
 | add | add | full | 
+| remove | remove | full -  except dry-run | 
 
-Not supported - but planned
-~~~
-remove [-npsw] <pool> <device> ...
-~~~ 
 
 Future versions
 ~~~
