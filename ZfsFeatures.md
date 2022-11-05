@@ -16,9 +16,14 @@
 | holds | | Full | 
 | release | | Full | 
 
-**Potential future development**
+**Future**
 ~~~
 rename
+rollback
+~~~
+
+**Potential future development**
+~~~
 allow
 unallow
 load-key
