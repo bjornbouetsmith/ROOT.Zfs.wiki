@@ -18,6 +18,7 @@
 
 **Potential future development**
 ~~~
+rename
 allow
 unallow
 load-key
