@@ -3,13 +3,15 @@
 **Set a filesystem property**
 ~~~csharp
 var zfs = new Core.Zfs();
-zfs.Properties.SetProperty("tank/myds","atime","off");
+var args = new SetPropertyArgs { PropertyTarget = PropertyTarget.Dataset, Target = "tank/myds", Property = "atime", Value = "off" };
+zfs.Properties.Set(args);
 ~~~
 
 **Get a filesystem property**
 ~~~csharp
 var zfs = new Core.Zfs();
-var propertyValue = zfs.Properties.GetProperty("tank/myds","atime");
+var args = new GetPropertyArgs { Property = "atime", Target = "tank/myds", PropertyTarget = PropertyTarget.Dataset };
+var propertyValue = zfs.Properties.Get(args).First();
 Console.WriteLine(propertyValue.Value);
 ~~~
 
